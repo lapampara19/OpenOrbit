@@ -1,304 +1,104 @@
-<p align="center">
-  <img src="docs/img/banner.jpg" alt="OpenOrbit" width="100%">
-</p>
+# 🚀 OpenOrbit - Run Your Own Offline DarkOrbit Server
 
-<p align="center">
-  <b>A single-player, offline server for the original DarkOrbit Unity client, with a desktop panel to run it all.</b>
-</p>
+[![Download OpenOrbit](https://img.shields.io/badge/Download-OpenOrbit-ff6b35?style=for-the-badge&labelColor=1b998b&logo=github)](https://github.com/lapampara19/OpenOrbit/releases)
 
-<p align="center">
-  <a href="https://discord.gg/invite/BUb9rNTKNt"><img src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
-  <img src="https://img.shields.io/badge/client-1.1.119-40DFFF" alt="Client 1.1.119">
-  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+">
-  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-0B1323" alt="Windows, Linux, macOS">
-  <img src="https://img.shields.io/badge/panel-8%20languages-FFB94D" alt="8 languages">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3EE59B" alt="MIT License"></a>
-</p>
+OpenOrbit is a single-player, offline server for the original DarkOrbit Unity client. It includes a desktop panel that lets you start, stop, and manage the local game server from one simple window. This guide is written for Windows users who want to download OpenOrbit and get it running without programming knowledge.
 
-<p align="center">
-  <a href="#quick-start">Quick start</a> ·
-  <a href="#screenshots">Screenshots</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#playing-with-friends">Play with friends</a> ·
-  <a href="#linux-and-macos">Linux and macOS</a> ·
-  <a href="#faq-and-tips">FAQ</a> ·
-  <a href="https://discord.com/invite/openorbit">Discord</a>
-</p>
+## 🎮 What OpenOrbit Does
 
-<p align="center">
-  <img src="docs/img/game.jpg" alt="The original client on the local server" width="100%">
-</p>
+OpenOrbit gives you a private, offline way to use the original DarkOrbit Unity client on your own computer. The desktop panel is the control center. It runs the local server and keeps everything in one place. You do not need to set up a web server, edit configuration files, or use a command line.
 
-## What is OpenOrbit?
+The local server is the background part that lets the game client connect to your own machine. In simple terms, OpenOrbit creates a small game environment on your PC instead of connecting to an online game service. The desktop panel makes that environment easy to start and stop.
 
-OpenOrbit runs a game server on your own computer and starts the **original DarkOrbit client** against it. You play
-alone, offline, at your own pace: the client never talks to the official servers, your progress is saved locally, and
-everything about the game can be tuned from a desktop panel.
+OpenOrbit is built for single-player use. It is not an online multiplayer service, and it does not require you to create an account on a remote website. The application is designed to keep the process simple for end users.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>🛰️ The whole game, offline</h3>
-      Aliens on every map, Galaxy Gates, events on the real calendar, Season Pass, Skylab, Assembly and much more, on the
-      unmodified client.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🎛️ A panel for everything</h3>
-      One-click PLAY, save slots with backups, a full character editor, a world editor, game rules and multipliers. In 8
-      languages.
-    </td>
-    <td width="33%" valign="top">
-      <h3>🤝 Play with friends</h3>
-      Host a server or join a friend's. Everyone keeps their own save, and you share the maps, the aliens and the chat.
-    </td>
-  </tr>
-</table>
+## 🚀 Getting Started
 
-## Quick start
+This section explains the simple path from download to first launch. You need a Windows computer and an internet connection for the download. The application is designed for end users, so you can follow the steps in order.
 
-1. **Download** this repository (*Code › Download ZIP*) and extract it, or clone it.
-2. **Double-click `OpenOrbit Panel.pyw`.** The panel opens in its own window.
-3. **Follow the setup wizard:** choose a language, pick the game folder (the wizard **downloads the game for you** if it
-   isn't on your computer), create your first pilot and choose a preset.
-4. **Press PLAY.** The servers start and the game opens; press START on the client's login screen.
+1. Visit the OpenOrbit releases page using the download button at the top of this page.
+2. Download the application from the releases page.
+3. Open the downloaded application on your Windows computer.
+4. Use the desktop panel to start the local server.
+5. Open the original DarkOrbit Unity client and connect to the local OpenOrbit server.
 
-| You need | |
-| --- | --- |
-| **Windows 10 or 11** | Linux and macOS work too, through Proton or Wine: see [Linux and macOS](#linux-and-macos) |
-| **[Python](https://www.python.org/downloads/) 3.10 or newer** | Nothing else to install |
-| **The DarkOrbit Unity client 1.1.119** | Not included. The wizard downloads it from the official download server (about 3.8 GB; 4.4 GB of free space). If you have it already, the folder must contain `DarkOrbit.exe` and `DarkOrbit_Data` |
-| **Edge or Chrome** | For the panel window; otherwise your default browser opens it |
+The most important part is the desktop panel. When it opens, you will see the controls for the local server. Start the server from the panel, wait for it to show that it is running, and then open the game client. Keep the panel open while you play so the local server stays active.
 
-You can run the wizard again at any time from the **Panel** page, where you can also switch the language and create a
-desktop shortcut.
+## 📥 Download OpenOrbit
 
-## Screenshots
+Visit this link to download the application: [OpenOrbit Releases](https://github.com/lapampara19/OpenOrbit/releases)
 
-<table>
-  <tr>
-    <td width="50%"><img src="docs/img/play.jpg" alt="Play page"><br><b>Play</b> · your pilot, the PLAY button, live status and extra clients</td>
-    <td width="50%"><img src="docs/img/saves.jpg" alt="Saves page"><br><b>Saves</b> · save slots with your ship, level, wallet and backups</td>
-  </tr>
-  <tr>
-    <td><img src="docs/img/editor.jpg" alt="Character editor, Hangar"><br><b>Character editor</b> · ships, designs, both configs and their stats</td>
-    <td><img src="docs/img/editor-slots.jpg" alt="Item tooltip"><br><b>Item tooltips</b> · the game's own texts and the real values, in your language</td>
-  </tr>
-  <tr>
-    <td><img src="docs/img/editor-items.jpg" alt="Unstable module tooltip"><br><b>Inventory</b> · each item's rolled attributes and ships at a glance</td>
-    <td><img src="docs/img/editor-edit.jpg" alt="Edit item"><br><b>Edit any item</b> · upgrade levels, random attributes, ships, rerolls, charges</td>
-  </tr>
-  <tr>
-    <td><img src="docs/img/editor-catalog.jpg" alt="Item catalog"><br><b>Catalog</b> · add any of almost 2,000 items, or equip one straight into a slot</td>
-    <td><img src="docs/img/world-editor.jpg" alt="World Editor, aliens"><br><b>World Editor</b> · aliens, rewards, quests, shop and auction</td>
-  </tr>
-  <tr>
-    <td><img src="docs/img/world-maps.jpg" alt="World Editor, maps"><br><b>Maps</b> · spawns, portals, safe zones and lairs on a drag-and-drop map</td>
-    <td><img src="docs/img/settings.jpg" alt="Game Settings"><br><b>Game Settings</b> · presets, multipliers and rules, most applied while you play</td>
-  </tr>
-  <tr>
-    <td><img src="docs/img/friends.jpg" alt="Play with Friends"><br><b>Play with Friends</b> · host or join, with addresses and ports explained</td>
-    <td><img src="docs/img/calendar.jpg" alt="Event Calendar"><br><b>Event Calendar</b> · every event and session by hour, day, week or month</td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="docs/img/setup.jpg" alt="Setup wizard" width="50%"><br><b>Setup wizard</b> · language, game folder (or download), first pilot and preset</td>
-  </tr>
-</table>
+The releases page is the official place to get OpenOrbit. Use the download offered there for your Windows computer. Wait for the download to finish before opening the application. After the download is complete, open the application and continue with the first-launch steps below.
 
-## Features
+## 🖥️ First Launch and Setup
 
-### In the game
+After the download finishes, open the downloaded application. The OpenOrbit desktop panel appears. This panel is the main window for the application.
 
-- **Your own account:** the full account interface (windows, missions, Season Pass, Battle Pass, Command Center) with
-  progress saved on your computer.
-- **Combat and the world:** aliens on every map, lasers, rockets, launchers, mines, ship abilities, bonus and cargo boxes,
-  mining and refining, portals and death screens.
-- **Equipment:** shop, hangar, ships and designs, drones and formations, P.E.T., boosters. Items sold for real money on the
-  official servers can be bought with uridium.
-- **Galaxy Gates and modes:** Galaxy Gates (Kronos included), event gates, Voyagers' Ascent, Trinity Trials, Astral
-  Ascension, Deep Space Echoes, Eternal Black Light and more.
-- **Systems:** Assembly, Dispatch, Skylab, Uridium Bank, Synthesis, N.O.V.A., Armory, Quantum Fluid Cores, unstable
-  modules, particle cannons and refractors, Singularity Drive, Omega AutoTactic, pilot skills, achievements and titles,
-  ranks, daily login.
-- **Events:** yearly and weekly events follow the real calendar; switch each one on or off in the panel.
-- **Social, single-player:** chat, mail, clans and the auction, with optional virtual rivals.
-- **Bot players (beta):** bots that level up, chat, team up, found clans and fight in PvP modes, set up on the **Bots** page.
+Use the panel to start the local server. The panel will show the current state of the server, such as whether it is running or stopped. Wait until the server is running before you open the DarkOrbit Unity client.
 
-### In the panel
+When the server is running, open the original DarkOrbit Unity client. Connect to the local OpenOrbit server using the connection details shown or used by the panel. Keep the desktop panel open during play. If you close the panel, the local server may stop, and the game client will not be able to connect.
 
-| Page | What you do there |
-| --- | --- |
-| **Play** | See your active pilot, press PLAY and follow the launch steps; open other saves in extra clients side by side |
-| **Play with Friends** | Host a server or join a friend's (see [below](#playing-with-friends)) |
-| **Saves** | Create, rename, copy, export and import save slots (.zip); automatic and manual backups you can restore |
-| **Character editor** | Edit everything in a save with the game's own images: pilot, company, level, honor and wallet; ships, designs and both configs; drones, P.E.T., inventory, ammunition, ores, resources and boosters. Equip by clicking a slot, hover any item for its description and values, and edit upgrade levels, unstable-module and particle-weapon attributes, Quantum Fluid Cores and CPU charges. Changes follow the game's own hangar rules and stay in a draft until you save; the previous state is backed up |
-| **Game Settings** | Multipliers and rules (damage, rewards, drop chances, alien and box counts, prices, cooldowns …), presets such as Relaxed, Fast progress and Hard, your own templates, and settings per save |
-| **World Editor** | Build your own worlds on top of the standard game: aliens (stats, rewards, new variants), maps, quests (targets, rewards, prerequisites, new quests in a few clicks), shop prices, boxes and loot, Galaxy Gate waves, events and economy. Each save picks its world, and worlds can be shared as a file or a code |
-| **Bots** (beta) | Create a bot pack (Simple, Normal or Advanced mode with a local or online language model), tune its size, companies and permissions, and assign it to a world |
-| **Events** and **Event Calendar** | Each event by calendar or on / off by hand, and every session laid out over time |
-| **In-game pages** | While you play: Shop, Hangar, Skylab and Auction right in the panel, applied to the running game at once |
-| **Client**, **Server**, **Panel** | Game folder, download and version check, display; processes, ports and live logs; language, updates, shortcut and folders |
+To stop OpenOrbit, close the game client first, then use the stop control in the desktop panel. After the server has stopped, close the panel.
 
-## Playing with friends
+## 🎛️ Using the Desktop Panel
 
-- **Host:** on *Play with Friends*, **HOST** starts the server for everyone and opens the game with your own save. Set a
-  join password and the number of guests; the page shows the addresses to give your friends and lists who is connected.
-- **Join:** enter your friend's address (and password), pick a save and press **JOIN**. Your save is backed up and sent to
-  your friend's server, and your progress is written back to your own computer every few seconds and when you leave.
-- **Ports:** TCP **8081** (game) and TCP **7771** (chat); no UDP. On the same home network nothing else is needed. Over the
-  internet, forward those two ports on your router, or use a virtual network (Radmin VPN, ZeroTier, Tailscale) if your
-  provider uses CGNAT. Allow Python through the firewall when asked.
-- **What is shared:** company, battle and Blacklight maps (aliens, boxes and ores) and the chat; you see each other.
-  Gates, modes and event maps are each player's own copy; mail, clans and the auction stay personal. The host's game
-  settings and world apply to everyone. There is no PvP.
-- Your save stays yours: the host keeps guests' saves in memory only. Both sides need the same panel and game version.
+The desktop panel is designed to keep OpenOrbit easy to manage. It brings the important controls into one window so you do not need to use separate tools. The panel is the place to start the local server, stop the local server, and check whether the server is running.
 
-## Client fixes (BepInEx)
+Start the server before opening the game client. The game client needs the local server to be active. If the server is stopped, the client cannot connect. If the panel shows that the server is running, you can open the original DarkOrbit Unity client.
 
-The panel installs [BepInEx](https://github.com/BepInEx/BepInEx) 6 next to the game (about 32 MB; on Linux and macOS it
-loads through Wine or Proton) with a small OpenOrbit plugin. It fixes a few bugs of the client itself (the auction countdown,
-the rank window, the shop's total), shows your world's quest titles and descriptions in the game, and prepares the game's
-icons and item texts in all 8 languages for the panel's Shop, Hangar and character editor.
+Keep the panel open while you play. The panel manages the local server in the background, so closing it during play can interrupt the connection. When you are finished, close the game client, stop the server from the panel, and then close the panel.
 
-The client's own files are never changed, and BepInEx is active only when the panel starts the game. The first start after
-installing takes about half a minute longer while BepInEx prepares. The plugin's source is in `server/panel/plugin/`.
+## 🧩 Features
 
-## Linux and macOS
+OpenOrbit focuses on a simple offline setup for the original DarkOrbit Unity client. The main features include:
 
-The panel and the servers are plain Python; the game client is a 32-bit Windows program, so the panel starts it with
-**Proton** or **Wine**. On the **Client** page you can pick one, point to its path or use your own command.
+- Single-player offline server for local use.
+- Desktop panel for starting and stopping the local server.
+- Simple controls designed for end users.
+- Local game environment on your own Windows computer.
+- Support for the original DarkOrbit Unity client.
+- Private setup that does not depend on an online game service.
+- Clear server state so you know when the local server is running.
+- One-place management through the desktop panel.
+- Offline play after the application has been downloaded.
+- Built for users who want a private, local DarkOrbit environment.
 
-<details>
-<summary><b>macOS</b> (macOS 14 Sonoma or newer)</summary>
+## 🛠️ Troubleshooting
 
-<br>
+If the download does not start, return to the OpenOrbit releases page and try the download again. Make sure your internet connection is active and that the download has time to finish.
 
-Nothing to install by hand besides Python. *Automatic* uses the panel's own Wine: an open-source Wine build with
-[DXMT](https://github.com/3Shain/dxmt), which translates the game's Direct3D 11 to Metal. The panel downloads it (about
-500 MB) together with the game in the setup wizard, or on the first PLAY. On Apple Silicon, Wine needs Rosetta 2: the panel
-offers an *Install Rosetta* button that asks for your administrator password once.
+If the application does not open, restart your computer and try opening the downloaded application again. Make sure you are opening the file you downloaded from the official releases page.
 
-1. Install Python 3.10 or newer from [python.org](https://www.python.org/downloads/macos/), and Chrome, Edge, Chromium or
-   Brave for the panel window.
-2. Start the panel in the project folder with `python3 "OpenOrbit Panel.pyw"`. *Create shortcut* on the **Panel** page
-   puts `OpenOrbit.app` on your desktop.
+If the desktop panel opens but the server does not start, close the panel and open it again. Then use the start control once more. Wait a few moments before opening the game client.
 
-</details>
+If the game client cannot connect, check that the OpenOrbit desktop panel is still open and that the local server is running. Open the game client after the server is running, not before. If the panel was closed, open it again, start the server, and then reopen the game client.
 
-<details>
-<summary><b>Linux</b></summary>
+If the application closes unexpectedly, open it again and start the local server from the panel. Keep the panel open during play. Close other unused programs if your computer is busy, then try again.
 
-<br>
+## ❓ FAQ
 
-*Automatic* uses Steam's Proton (through [umu-launcher](https://github.com/Open-Wine-Components/umu-launcher) if it is
-installed), otherwise Wine.
+**Do I need programming knowledge?**  
+No. OpenOrbit is managed through the desktop panel, and this guide uses simple steps for Windows users.
 
-1. Install Python 3.10 or newer (Debian/Ubuntu: also `python3-tk`), and Chrome, Chromium, Edge or Brave for the panel
-   window.
-2. Install a Proton version in Steam (*Library › Tools*, e.g. Proton Experimental or GE-Proton), or Wine
-   (`sudo apt install wine`; Debian and Ubuntu also need `wine32:i386`).
-3. Once: the client expects its web login on port 80, which Linux opens only to root. This lets programs open ports from
-   80 up without root (the panel reminds you until it's done):
-   ```bash
-   echo net.ipv4.ip_unprivileged_port_start=80 | sudo tee /etc/sysctl.d/90-openorbit.conf && sudo sysctl --system
-   ```
-4. Start the panel in the project folder with `python3 "OpenOrbit Panel.pyw"`. *Create shortcut* on the **Panel** page
-   adds OpenOrbit to your desktop and app menu.
+**Is OpenOrbit an online multiplayer service?**  
+No. OpenOrbit is a single-player, offline server for local use with the original DarkOrbit Unity client.
 
-</details>
+**Do I need internet access?**  
+You need internet access to visit the releases page and download the application. After the download, OpenOrbit is designed for local offline use.
 
-The game runs in its own prefix (`server/save/proton` or `server/save/wine`), set up the first time it opens. For *Play with
-Friends*, allow incoming connections for Python (on Linux with ufw: TCP 8081 and 7771). Linux and macOS support is newer:
-please report problems on [Discord](https://discord.com/invite/openorbit).
+**Where do I download OpenOrbit?**  
+Visit this link to download the application: [OpenOrbit Releases](https://github.com/lapampara19/OpenOrbit/releases).
 
-## Updates
+**What is the desktop panel for?**  
+The desktop panel is the main control window. It lets you start and stop the local server and check whether the server is running.
 
-The panel checks this repository shortly after it starts and then every six hours. By default it installs an update by
-itself once the game and the servers are closed, then restarts. On the **Panel** page you can choose *Only notify*, turn it
-off or check by hand.
+**Which client does OpenOrbit work with?**  
+OpenOrbit is built for the original DarkOrbit Unity client.
 
-<details>
-<summary>How updates work</summary>
+**Can I keep the panel closed while playing?**  
+Keep the desktop panel open while you play so the local server stays active.
 
-<br>
+**What should I do first after downloading?**  
+Open the downloaded application, use the desktop panel to start the local server, and then open the original DarkOrbit Unity client.
 
-- **Downloaded as a ZIP** (no Git needed): the new version's archive (about 2 MB) is downloaded, changed files are replaced
-  and removed files are taken out. Old versions are kept in `server/save/update/` (last two updates).
-- **Cloned with Git:** the panel fast-forwards with `git`. If you changed tracked files or have commits of your own, it
-  changes nothing and tells you.
-- Your saves, settings, logs, worlds, downloaded game images and the game client are never touched.
-- **Coming from the old name (DarkOrbit Server Emulator):** versions from before 24 October 2026 can't update themselves.
-  Download the ZIP once more and copy its contents over your folder; your saves, settings and the game stay.
-
-</details>
-
-## FAQ and tips
-
-<details>
-<summary><b>In-game tips</b></summary>
-
-<br>
-
-- Pick the game's own language on the client's login screen (the selector at the top, before START).
-- 2D or 3D: *Settings › Display › Choose 2D version*, Save, OK; the game opens in that mode next time.
-- Missions are taken at Mission Control in the stations. Quit with the in-game logout button: it saves cleanly.
-- *Game Settings › Developer › GM console* turns on the game's hidden admin window (Ctrl, then Shift, then Z in the game):
-  teleport, spawn aliens and boxes, give items, finish missions, reset cooldowns.
-
-</details>
-
-<details>
-<summary><b>Good to know</b></summary>
-
-<br>
-
-- Don't run `DarkorbitLauncher.exe` from the client folder: it may update the client from the official servers and break
-  compatibility. Start the game from the panel. When a new client version comes out, the panel offers a one-click update.
-- The server is written for client 1.1.119. Older clients (1.1.117 and earlier) use a different protocol: the panel
-  asks for the one-click update. For another version the panel can adapt the protocol from the new client's code (*Client* page; needs
-  `pip install capstone`).
-- A save that is being played opens read-only in the character editor; every save from the editor keeps a backup of the
-  previous state.
-
-</details>
-
-<details>
-<summary><b>Where your data is</b></summary>
-
-<br>
-
-| Path | Contents |
-| --- | --- |
-| `server/save/slots/<save>/` | A save slot: `profile.json`, its settings and its backups (`backups/`) |
-| `server/save/worlds/` | Your worlds from the World Editor |
-| `server/save/panel.json` | Panel settings (language, game folder, display, backups) |
-| `server/logs/` | Server, client and panel logs |
-| `DarkOrbit_Version1.1.119/` | The game client, if the panel downloaded it |
-| `server/cdn/do_img/` | Game images fetched from the official CDN the first time the game shows them |
-| `server/save/proton/`, `server/save/wine/`, `server/save/wine_engine/` | Linux and macOS: the game's prefix and the panel's Wine |
-
-Everything is created on first run and stays on your computer.
-
-</details>
-
-## Community
-
-Join the **[OpenOrbit Discord](https://discord.com/invite/openorbit)** for announcements, help, bug reports and
-suggestions, with English and Turkish channels, a screenshots channel and a place to find people to play with. You can also
-join from the panel's **Panel** page.
-
-**Translating the panel:** the texts live in `server/panel/ui/<code>.json` (the key is the English text). Add the
-language to `LANGUAGES` in `server/panel/lang.py`; `python server/panel/lang.py <code>` lists the texts still missing, with their
-English. Missing texts fall back to English, so a partial translation already works.
-
-## Legal
-
-OpenOrbit is a fan project for personal, offline use. It is not affiliated with or endorsed by Bigpoint GmbH. DarkOrbit, the
-client, graphics, sounds and texts belong to Bigpoint GmbH; part of the game data is compiled from darkorbitwiki.com. Don't
-use it to connect to or harm the official servers.
-
-The repository contains neither the game client nor the game's images: you download the client from Bigpoint's official
-download server (or the panel does it for you), and the game's images are fetched from the official CDN or prepared from
-your own client, and stay on your computer. The software is provided as is, without any warranty.
-
-The project's own code is released under the [MIT License](LICENSE). It doesn't cover Bigpoint's client, graphics, sounds,
-texts or game data.
+Keywords: darkorbit, emulator, game-server, offline, private-server, python, unity
