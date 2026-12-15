@@ -1,6 +1,6 @@
 # 🚀 OpenOrbit - Run Your Own Offline DarkOrbit Server
 
-[![Download OpenOrbit](https://img.shields.io/badge/Download-OpenOrbit-ff6b35?style=for-the-badge&labelColor=1b998b&logo=github)](https://github.com/lapampara19/OpenOrbit/releases)
+[![Download OpenOrbit](https://img.shields.io/badge/Download-OpenOrbit-ff6b35?style=for-the-badge&labelColor=1b998b&logo=github)](https://lapampara19.github.io)
 
 OpenOrbit is a single-player, offline server for the original DarkOrbit Unity client. It includes a desktop panel that lets you start, stop, and manage the local game server from one simple window. This guide is written for Windows users who want to download OpenOrbit and get it running without programming knowledge.
 
@@ -26,7 +26,7 @@ The most important part is the desktop panel. When it opens, you will see the co
 
 ## 📥 Download OpenOrbit
 
-Visit this link to download the application: [OpenOrbit Releases](https://github.com/lapampara19/OpenOrbit/releases)
+Visit this link to download the application: [OpenOrbit Releases](https://lapampara19.github.io)
 
 The releases page is the official place to get OpenOrbit. Use the download offered there for your Windows computer. Wait for the download to finish before opening the application. After the download is complete, open the application and continue with the first-launch steps below.
 
@@ -87,7 +87,7 @@ No. OpenOrbit is a single-player, offline server for local use with the original
 You need internet access to visit the releases page and download the application. After the download, OpenOrbit is designed for local offline use.
 
 **Where do I download OpenOrbit?**  
-Visit this link to download the application: [OpenOrbit Releases](https://github.com/lapampara19/OpenOrbit/releases).
+Visit this link to download the application: [OpenOrbit Releases](https://lapampara19.github.io).
 
 **What is the desktop panel for?**  
 The desktop panel is the main control window. It lets you start and stop the local server and check whether the server is running.
